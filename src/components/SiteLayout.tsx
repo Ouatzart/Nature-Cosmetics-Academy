@@ -10,7 +10,7 @@ export function Navbar({ cartCount, onCartOpen }: Props) {
   const location = useLocation()
   const closeMenu = () => setMenuOpen(false)
   const links = [
-    { to: '/academy', label: 'Academy' },
+    { to: '/academy', label: 'Books' },
     { to: '/shop', label: 'Shop' },
     { to: '/blog', label: 'Blog' },
     { to: '/about', label: 'Our story' },
@@ -44,7 +44,7 @@ export function Footer() {
           <p>Thoughtful education for a more informed, creative relationship with natural beauty.</p>
           <SocialLinks />
         </div>
-        <div className="footer-column"><h3>Explore</h3><Link to="/academy">The academy</Link><Link to="/shop">Shop ingredients</Link><Link to="/blog">The blog</Link><Link to="/student">Student area</Link></div>
+        <div className="footer-column"><h3>Explore</h3><Link to="/academy">Books</Link><Link to="/shop">Shop ingredients</Link><Link to="/blog">The blog</Link><Link to="/student">Student area</Link></div>
         <div className="footer-column"><h3>Get in touch</h3><Link to="/contact">Contact us</Link><a href="mailto:hello@natureacademy.example">hello@natureacademy.example</a><p>Studio location shared soon<br />By appointment only</p></div>
         <div className="footer-news"><span className="eyebrow eyebrow-light">THE BOTANICAL LETTER</span><h3>A little inspiration, naturally.</h3><p>Occasional notes from our studio, delivered with care.</p><NewsletterForm compact /></div>
       </div>

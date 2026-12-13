@@ -34,7 +34,7 @@ function PageMetadata() {
   useEffect(() => {
     const titles: Record<string, string> = {
       '/': 'Nature Cosmetics Academy — Learn the Art of Natural Beauty',
-      '/academy': 'Online Academy | Nature Cosmetics Academy',
+      '/academy': 'Books | Nature Cosmetics Academy',
       '/shop': 'Shop | Nature Cosmetics Academy',
       '/blog': 'Blog | Nature Cosmetics Academy',
       '/about': 'Our Story | Nature Cosmetics Academy',
