@@ -36,7 +36,7 @@ function PageMetadata() {
       '/': 'Nature Cosmetics Academy — Learn the Art of Natural Beauty',
       '/academy': 'Online Academy | Nature Cosmetics Academy',
       '/shop': 'Shop | Nature Cosmetics Academy',
-      '/blog': 'The Botanical Journal | Nature Cosmetics Academy',
+      '/blog': 'Blog | Nature Cosmetics Academy',
       '/about': 'Our Story | Nature Cosmetics Academy',
       '/partners': 'Partners | Nature Cosmetics Academy',
       '/contact': 'Contact | Nature Cosmetics Academy',
@@ -54,7 +54,7 @@ function PageMetadata() {
       : undefined
     const baseTitle = course ? `${course.title} | Nature Cosmetics Academy`
       : product ? `${product.name} | Nature Cosmetics Academy`
-        : article ? `${article.title} | The Botanical Journal`
+        : article ? `${article.title} | Alchemike Blog`
           : titles[location.pathname] || 'Learn, create and master natural beauty formulations'
     const pageDescription = course?.description || product?.description || article?.excerpt
       || (location.pathname === '/shop' ? 'Shop ingredients, tools and lesson-ready kits for natural cosmetics making.' : 'Learn, create and master natural beauty formulations through professional lessons and practical knowledge.')

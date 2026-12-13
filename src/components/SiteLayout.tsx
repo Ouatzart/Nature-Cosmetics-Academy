@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { ArrowUpRight, Facebook, Instagram, Menu, ShoppingBag, X, Youtube } from 'lucide-react'
+import { PaymentRegionStrip } from './Forms'
 
 type Props = { cartCount: number; onCartOpen: () => void }
 
@@ -11,7 +12,7 @@ export function Navbar({ cartCount, onCartOpen }: Props) {
   const links = [
     { to: '/academy', label: 'Academy' },
     { to: '/shop', label: 'Shop' },
-    { to: '/blog', label: 'Journal' },
+    { to: '/blog', label: 'Blog' },
     { to: '/about', label: 'Our story' },
     { to: '/partners', label: 'Partners' },
   ]
@@ -43,10 +44,11 @@ export function Footer() {
           <p>Thoughtful education for a more informed, creative relationship with natural beauty.</p>
           <SocialLinks />
         </div>
-        <div className="footer-column"><h3>Explore</h3><Link to="/academy">The academy</Link><Link to="/shop">Shop ingredients</Link><Link to="/blog">The journal</Link><Link to="/student">Student area</Link></div>
+        <div className="footer-column"><h3>Explore</h3><Link to="/academy">The academy</Link><Link to="/shop">Shop ingredients</Link><Link to="/blog">The blog</Link><Link to="/student">Student area</Link></div>
         <div className="footer-column"><h3>Get in touch</h3><Link to="/contact">Contact us</Link><a href="mailto:hello@natureacademy.example">hello@natureacademy.example</a><p>Studio location shared soon<br />By appointment only</p></div>
         <div className="footer-news"><span className="eyebrow eyebrow-light">THE BOTANICAL LETTER</span><h3>A little inspiration, naturally.</h3><p>Occasional notes from our studio, delivered with care.</p><NewsletterForm compact /></div>
       </div>
+      <PaymentRegionStrip />
       <div className="footer-bottom"><span>© 2025 Nature Cosmetics Academy · Demonstration website</span><span>Educational content is not a substitute for safety assessment or professional advice.</span><Link to="/admin">Admin preview</Link></div>
     </footer>
   )

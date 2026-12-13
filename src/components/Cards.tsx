@@ -19,7 +19,7 @@ export function ProductCard({ product, onAdd }: { product: Product; onAdd: (prod
 export function BlogCard({ article }: { article: Article }) {
   return <article className="blog-card">
     <Link to={`/journal/${article.id}`} className="blog-image"><img src={article.image} alt="" loading="lazy" /></Link>
-    <div className="blog-card-copy"><span className="eyebrow">{article.category}</span><h3><Link to={`/journal/${article.id}`}>{article.title}</Link></h3><p>{article.excerpt}</p><div className="blog-byline"><span>{article.author}</span><span>{article.date}</span></div></div>
+    <div className="blog-card-copy"><span className="eyebrow">{article.category}</span><h3><Link to={`/journal/${article.id}`}>{article.title}</Link></h3><p>{article.excerpt}</p><div className="blog-byline"><span>{article.author}</span><span>{article.date}</span></div><Link className="text-link blog-read-more" to={`/journal/${article.id}`}>Read more <ArrowRight size={15} /></Link></div>
   </article>
 }
 
