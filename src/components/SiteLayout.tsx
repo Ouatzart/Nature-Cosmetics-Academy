@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { ArrowUpRight, Facebook, Instagram, Leaf, Menu, ShoppingBag, X, Youtube } from 'lucide-react'
+import { ArrowUpRight, Facebook, Instagram, Menu, ShoppingBag, X, Youtube } from 'lucide-react'
 
 type Props = { cartCount: number; onCartOpen: () => void }
 
@@ -21,8 +21,7 @@ export function Navbar({ cartCount, onCartOpen }: Props) {
       <div className="announcement">A little knowledge grows into something beautiful <span>·</span> Explore our learning library</div>
       <header className={location.pathname === '/' ? 'site-header home-header' : 'site-header'}>
         <Link className="brand" to="/" onClick={closeMenu} aria-label="Alchemike home">
-          <span className="brand-mark"><Leaf size={19} strokeWidth={1.6} /></span>
-          <span className="brand-copy"><strong>Alchemike</strong><small>NATURAL COSMETICS</small></span>
+          <span className="brand-logo-crop"><img src="/images/alchemike-logo.png" alt="Alchemike Natural Cosmetics" /></span>
         </Link>
         <button className="mobile-menu-toggle" aria-label={menuOpen ? 'Close menu' : 'Open menu'} aria-expanded={menuOpen} aria-controls="main-navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
         <nav id="main-navigation" className={menuOpen ? 'main-nav is-open' : 'main-nav'} aria-label="Main navigation">
@@ -40,7 +39,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="footer-main">
         <div className="footer-brand">
-          <Link className="brand brand-light" to="/"><span className="brand-mark"><Leaf size={19} /></span><span className="brand-copy"><strong>Alchemike</strong><small>NATURAL COSMETICS</small></span></Link>
+          <Link className="brand brand-light" to="/" aria-label="Alchemike home"><span className="brand-logo-crop"><img src="/images/alchemike-logo.png" alt="Alchemike Natural Cosmetics" /></span></Link>
           <p>Thoughtful education for a more informed, creative relationship with natural beauty.</p>
           <SocialLinks />
         </div>

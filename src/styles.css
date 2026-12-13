@@ -39,11 +39,10 @@ img { display: block; width: 100%; border-radius: var(--corner-radius); }
 .announcement span { color: #9faa8e; }
 .site-header { height: 82px; padding: 0 5.2%; display: flex; align-items: center; justify-content: space-between; gap: 28px; background: #fbfaf6; position: relative; z-index: 20; border-bottom: 1px solid rgba(47,64,51,.07); }
 .site-header.home-header { margin-bottom: -82px; background: rgba(251,250,246,.94); border-bottom-color: rgba(47,64,51,.1); backdrop-filter: blur(10px); }
-.brand { display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; }
-.brand-mark { width: 37px; height: 37px; border: 1px solid #aeb8a1; border-radius: 50%; display: grid; place-items: center; color: #62735d; }
-.brand-copy { display: grid; gap: 1px; }
-.brand-copy strong { font-family: var(--serif); font-size: 26px; font-weight: 500; letter-spacing: -.035em; line-height: 1; }
-.brand-copy small { font-size: 8px; letter-spacing: .17em; }
+.brand { display: inline-flex; align-items: center; flex-shrink: 0; }
+.brand-logo-crop { position: relative; display: block; width: 130px; height: 62px; overflow: hidden; }
+.brand-logo-crop img { position: absolute; top: -25.4px; left: -5.7px; width: 142.5px; max-width: none; border-radius: 0; }
+.brand-light .brand-logo-crop img { filter: brightness(0) invert(1); }
 .main-nav { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 2.8vw, 40px); flex: 1; }
 .main-nav > a { position: relative; padding: 9px 0; font-size: 14px; font-weight: 500; color: #465447; transition: color .2s ease; }
 .site-header.home-header .main-nav > a { color: #263a2d; font-size: 15px; font-weight: 600; }
@@ -204,8 +203,6 @@ img { display: block; width: 100%; border-radius: var(--corner-radius); }
 
 .site-footer { padding: 61px 5.2% 0; background: #293a30; color: #f1f0e8; }
 .footer-main { max-width: 1390px; margin: 0 auto; display: grid; grid-template-columns: 1.35fr .7fr .9fr 1.1fr; gap: 55px; padding-bottom: 49px; }
-.brand-light .brand-mark { border-color: #9cae98; color: #d5dece; }
-.brand-light .brand-copy small { color: #d1d9cc; }
 .footer-brand > p, .footer-news > p { max-width: 245px; margin: 19px 0; color: #bac4b9; font-size: 10px; line-height: 1.8; }
 .social-links { display: flex; align-items: center; gap: 8px; }
 .social-links a { width: 30px; height: 30px; border: 1px solid rgba(112,130,105,.42); border-radius: 50%; display: grid; place-items: center; color: #63755e; transition: transform .22s ease, color .22s ease, background .22s ease, border-color .22s ease; }
@@ -460,7 +457,6 @@ img { display: block; width: 100%; border-radius: var(--corner-radius); }
   .site-header { padding: 0 26px; gap: 15px; }
   .main-nav { gap: 17px; }
   .main-nav > a { font-size: 13px; }
-  .brand-copy strong { font-size: 22px; }
   .hero-copy { margin-left: 7%; width: 65%; }
   .welcome-grid { gap: 55px; }
   .welcome-image-wrap { min-height: 430px; }
@@ -480,10 +476,8 @@ img { display: block; width: 100%; border-radius: var(--corner-radius); }
   .announcement { height: 29px; font-size: 8px; }
   .site-header { height: 69px; padding: 0 19px; gap: 12px; }
   .site-header.home-header { margin-bottom: -69px; }
-  .brand { gap: 7px; }
-  .brand-mark { width: 33px; height: 33px; }
-  .brand-copy strong { font-size: 21px; }
-  .brand-copy small { font-size: 7px; }
+  .brand-logo-crop { width: 116px; height: 55px; }
+  .brand-logo-crop img { top: -22.6px; left: -5.1px; width: 127.1px; }
   .mobile-menu-toggle { width: 35px; height: 35px; display: grid; place-items: center; margin-left: auto; color: #435545; }
   .main-nav { position: absolute; top: 68px; left: 0; right: 0; display: none; align-items: stretch; gap: 0; padding: 9px 19px 18px; border-top: 1px solid var(--line); background: #fbfaf6; box-shadow: 0 14px 18px rgba(30,40,31,.08); }
   .main-nav.is-open { display: flex; flex-direction: column; }
@@ -630,8 +624,6 @@ img { display: block; width: 100%; border-radius: var(--corner-radius); }
 
 @media (max-width: 420px) {
   .container { width: calc(100% - 30px); }
-  .brand-copy strong { font-size: 19px; }
-  .brand-copy small { font-size: 6px; }
   .hero h1 { font-size: 47px; }
   .hero-actions .button { padding: 0 10px; }
   .course-grid, .blog-grid, .blog-grid-wide { grid-template-columns: 1fr; }
